@@ -687,12 +687,10 @@
             try {
                 // Submit the form to Formspree
                 const response = await fetch(form.action, {
-                    method: 'POST',
-                    body: new FormData(form),
-                    headers: {
-                        'Accept': 'application/json'
-                    }
-                });
+    method: 'POST',
+    body: new FormData(form)
+});
+
                 
                 // Simulate network delay for demo
                 await new Promise(resolve => setTimeout(resolve, 1500));
